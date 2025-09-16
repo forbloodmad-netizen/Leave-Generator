@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Leave Generator</title>
+    <link rel="stylesheet" href="main.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <h1>LEAVE GENERATOR</h1>
+    <div>
+        <form action="javascript:void(0);">
+            <input type="text" id="ID" name="ID" placeholder="BITS ID">
+            <input type="text" id="name" name="name" placeholder="NAME">
+            <input type="text" id="contact" name="contact" placeholder="CONTACT NO.">
+            <input type="text" id="room" name="room" placeholder="ROOM NO.">
+            <select id="hostel" name="hostel">
+                <option value="Srinivasa Ramanujan Bhawan">Srinivasa Ramanujan Bhawan</option>
+                <option value="Krishna Bhawan">Krishna Bhawan</option>
+                <option value="Gandhi Bhawan">Gandhi Bhawan</option>
+                <option value="Vishwakarma Bhawan">Vishwakarma Bhawan</option>
+                <option value="Meera Bhawan">Meera Bhawan</option>
+                <option value="Shankar Bhawan">Shankar Bhawan</option>
+                <option value="Vyas Bhawan">Vyas Bhawan</option>
+                <option value="Ram Bhawan">Ram Bhawan</option>
+                <option value="Budh Bhawan">Budh Bhawan</option>
+                <option value="Ashok Bhawan">Ashok Bhawan</option>
+            </select>
+            <br>
+            <label for="DEPARTURE">DEPARTURE DATE:</label>
+            <input type="date" id="DEPARTURE" name="DEPARTURE">
+            <br>
+            <br>
+            <label for="RETURN">RETURN DATE:</label>
+            <input type="date" id="RETURN" name="RETURN">
+        </form>
+    </div>
+    <button onclick="redirectToMain()">GENERATE</button>
+
+    <script>
+        function redirectToMain() {
+            // 1. Get all the values from the form inputs
+            const id = document.getElementById('ID').value;
+            const name = document.getElementById('name').value;
+            const contact = document.getElementById('contact').value;
+            const room = document.getElementById('room').value;
+            const hostel = document.getElementById('hostel').value;
+            const departure = document.getElementById('DEPARTURE').value;
+            const returnDate = document.getElementById('RETURN').value;
+
+            // Simple validation to ensure all fields are filled
+            if (!id || !name || !contact || !room || !hostel || !departure || !returnDate) {
+                alert('Please fill out all fields before generating the leave.');
+                return;
+            }
+
+            // 2. Store the form data in sessionStorage to access it on the next page
+            sessionStorage.setItem('studentId', id);
+            sessionStorage.setItem('studentName', name);
+            sessionStorage.setItem('studentContact', contact);
+            sessionStorage.setItem('studentRoom', room);
+            sessionStorage.setItem('studentHostel', hostel);
+            sessionStorage.setItem('departureDate', departure);
+            sessionStorage.setItem('returnDate', returnDate);
+
+            // 3. Redirect the browser to the status page
+            window.location.href = 'main.html';
+        }
+    </script>
+</body>
+</html>

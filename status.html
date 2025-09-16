@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Leaves Status</title>
+    <link rel="stylesheet" type="text/css" href="https://academic.bits-pilani.ac.in/SWD/Student/CSS/mystyle.css">
+    <link type="text/css" href="https://academic.bits-pilani.ac.in/SWD/Student/CSS/main.css" rel="stylesheet">
+</head>
+<body>
+    <form name="aspnetForm" method="post" action="#" id="aspnetForm">
+        <div id="main" align="center">
+            <table id="t1" border="0" cellpadding="0" cellspacing="0" width="100% " bgcolor="White">
+            <tbody><tr>
+                <td>
+                    <div id="Div1" align="left">
+                        <div class="headerWrapper" style="background-position: right 0px;">
+                            <div class="headerWrapperFix">
+                                <h1 class="hidden"><span>
+</span>                                    BITS Pilani</h1>
+                                <div class="logoWrapper">
+                                     <a href="#" class="logo" target="_blank">
+                                         <img src="https://academic.bits-pilani.ac.in/swd/Student/Images/BITS_Pilani-campus_logo.gif" alt="BITS Logo">
+                                     </a>
+                                </div>
+                              <ul class="mainNav">
+                                 <li><a href="#">Apply For Leaves</a></li>
+                                 <li><a href="#">Download Parent's Consent Form</a></li>
+                                 <li class=""><a href="#">Leaves Status</a></li>
+                            </ul>  
+                               <ul class="siteInfo" style="right: 110px; width: 380px; top: 8px; height: 50px">
+                                    <li style="width: 435px">
+                                        <p class="siteLog" style="text-align: center">
+                                            <br>
+                                            <span style="font-size: 0.9em"><span style="font-size: 1.1em">Student Welfare Division (SWD)</span> </span>
+                                        </p>
+                                    </li>
+                                </ul>
+
+                            </div>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+           <tr>
+                <td class="body_txt_in" style="height: 30px">
+                <table id="UserInfo" style="width: 100%">
+                <tbody>
+                <tr>
+                <td width="70%" align="left" style="margin-left:45px "><div> <span style="color:#211d70"><strong><span style="color:#211d70">&nbsp;&nbsp;&nbsp;&nbsp;W</span>elcome</strong>,</span>
+                  <span id="welcomeName" style="display:inline-block;color:#211D70;font-weight:bold;width:469px;"></span></div>
+                </td>
+                 <td width="30%"> 
+                        <table id="table_logout_details" width="100%">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                       <div id="div_logout" align="right" style="margin-right:20px">
+                                         <span id="ctl00_lbl_current_date" style="color:#211D70;font-weight:bold;">Tuesday, September 16, 2025</span>&nbsp;
+                                           <span id="ctl00_lbl_spacer" style="color:#211D70;font-weight:bold;">|</span>&nbsp;
+                                       <a class="footer" href="#"><strong><span style="font-size: 8pt">[Logout]</span></strong></a>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                </td>
+                </tr>
+                </tbody>
+                </table>
+                </td>
+            </tr>  
+            <tr>
+                <td>
+                    <table align="center" border="0" cellpadding="0" cellspacing="0" width="100%" style="height: 300px">
+                        <tbody>
+                            <tr>
+                                <td id="contentpane" style="width: 100%; vertical-align: top">
+                                    <div align="center">
+                                        <table border="0" cellpadding="0" align="center" cellspacing="0" style="width: 788px;">
+                                            <tbody>
+                                                <tr><td style="height:10px"></td></tr>
+                                                <tr valign="top">
+                                                    <td class="head_already" width="100%" style="height: 20px; margin-right:150px">
+                                                        <div align="center">Leaves Status</div>
+                                                    </td>
+                                                </tr>
+                                                <tr><td style="height:10px"></td></tr>
+                                            </tbody>
+                                        </table>
+                                        <table cellspacing="0" rules="all" border="1" style="border-color:#CCCCCC;border-width:1px;border-style:Solid;width:98%;border-collapse:collapse;">
+                                            <tbody>
+                                                <tr align="left" valign="middle" style="color:Black;background-color:#F4F4F4;border-color:#CCCCCC;border-width:1px;border-style:solid;font-weight:bold;">
+                                                    <th scope="col" style="width:50px;">Sr No.</th><th scope="col">IDNO</th><th scope="col">Name</th><th scope="col">Hostel</th><th scope="col">Room No.</th><th scope="col">Departure Date</th><th scope="col">Return Date</th><th scope="col">Leave Reason</th><th scope="col">Application Status</th><th scope="col">Leaves Applied On</th><th scope="col" style="width:90px;">Action</th><th scope="col" style="width:160px;">Download Leave Approval</th>
+                                                </tr>
+                                                <tr align="left" valign="middle">
+                                                    <td align="left" valign="top">1</td>
+                                                    <td id="tableId"></td>
+                                                    <td id="tableName"></td>
+                                                    <td id="tableHostel"></td>
+                                                    <td id="tableRoom"></td>
+                                                    <td id="tableDeparture"></td>
+                                                    <td id="tableReturn"></td>
+                                                    <td>Personal</td>
+                                                    <td style="color:rgb(0, 100, 0);font-weight:bold;">Approved</td>
+                                                    <td id="tableAppliedOn"></td>
+                                                    <td><a href="#"><b>View Details</b></a></td>
+                                                    <td>
+                                                        <a href="javascript:void(0);" onclick="modifyPdf()"><b>Download Leave Approval</b></a>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        </div>
+    </form>
+
+    <script src="https://unpkg.com/pdf-lib@1.4.0"></script>
+    <script src="https://unpkg.com/downloadjs@1.4.7"></script>
+    
+    <script>
+        // This function runs automatically when the page is loaded
+        window.onload = function() {
+            // 1. Retrieve the data from sessionStorage
+            const id = sessionStorage.getItem('studentId');
+            const name = sessionStorage.getItem('studentName');
+            const hostel = sessionStorage.getItem('studentHostel');
+            const room = sessionStorage.getItem('studentRoom');
+            const departureISO = sessionStorage.getItem('departureDate'); // e.g., "2025-09-16"
+            const returnISO = sessionStorage.getItem('returnDate'); // e.g., "2025-09-18"
+
+            // If no data is found, redirect back to the form page
+            if (!id) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            // Helper function to format dates from "YYYY-MM-DD" to "DD-Mon-YYYY"
+            function formatDate(isoString) {
+                if (!isoString) return '';
+                const date = new Date(isoString);
+                const options = { day: '2-digit', month: 'short', year: 'numeric' };
+                return date.toLocaleDateString('en-GB', options).replace(/ /g, '-');
+            }
+            
+            // Calculate "Applied On" date (let's say 4 days before departure)
+            const departureDateObj = new Date(departureISO);
+            departureDateObj.setDate(departureDateObj.getDate() - 4);
+            const appliedOnFormatted = formatDate(departureDateObj.toISOString().split('T')[0]);
+
+            // 2. Populate the HTML elements with the retrieved data
+            document.getElementById('welcomeName').innerText = name.toUpperCase();
+            document.getElementById('tableId').innerText = id.toUpperCase();
+            document.getElementById('tableName').innerText = name.toUpperCase();
+            document.getElementById('tableHostel').innerText = hostel;
+            document.getElementById('tableRoom').innerText = room;
+            document.getElementById('tableDeparture').innerText = formatDate(departureISO);
+            document.getElementById('tableReturn').innerText = formatDate(returnISO);
+            document.getElementById('tableAppliedOn').innerText = appliedOnFormatted;
+        };
+
+        // This is your original PDF modification function, now placed on this page
+        async function modifyPdf() {
+            // IMPORTANT: You must have a 'leave_template.pdf' file in the same directory.
+            const url = 'leave_template.pdf'; 
+            try {
+                const existingPdfBytes = await fetch(url).then(res => {
+                    if (!res.ok) {
+                        throw new Error(`Cannot fetch template PDF. Make sure 'leave_template.pdf' exists.`);
+                    }
+                    return res.arrayBuffer();
+                });
+
+                const { PDFDocument, rgb, StandardFonts } = PDFLib;
+                const pdfDoc = await PDFDocument.load(existingPdfBytes);
+                const font = await pdfDoc.embedFont(StandardFonts.Helvetica);
+                const pages = pdfDoc.getPages();
+                const firstPage = pages[0];
+
+                // Retrieve data from sessionStorage again to use in the PDF
+                const name = sessionStorage.getItem('studentName');
+                const id = sessionStorage.getItem('studentId');
+                const contact = sessionStorage.getItem('studentContact');
+                const room = sessionStorage.getItem('studentRoom');
+                const hostel = sessionStorage.getItem('studentHostel');
+                const departure = formatDate(sessionStorage.getItem('departureDate'));
+                const returnDate = formatDate(sessionStorage.getItem('returnDate'));
+                const fullHostel = `${room}, ${hostel}`;
+
+                // Example of drawing text on the PDF.
+                // You will need to adjust the X and Y coordinates to match your template.
+                firstPage.drawText(name, { x: 150, y: 650, font, size: 12, color: rgb(0, 0, 0) });
+                firstPage.drawText(id, { x: 150, y: 625, font, size: 12, color: rgb(0, 0, 0) });
+                firstPage.drawText(fullHostel, { x: 150, y: 600, font, size: 12, color: rgb(0, 0, 0) });
+                firstPage.drawText(contact, { x: 150, y: 575, font, size: 12, color: rgb(0, 0, 0) });
+                firstPage.drawText(departure, { x: 150, y: 525, font, size: 12, color: rgb(0, 0, 0) });
+                firstPage.drawText(returnDate, { x: 350, y: 525, font, size: 12, color: rgb(0, 0, 0) });
+
+                const pdfBytes = await pdfDoc.save();
+                download(pdfBytes, `${id}_leave_approval.pdf`, "application/pdf");
+
+            } catch (error) {
+                console.error(error);
+                alert(error.message);
+            }
+        }
+    </script>
+</body>
+</html>
